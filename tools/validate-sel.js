@@ -3,8 +3,7 @@ const path = require("path");
 const Ajv = require("ajv");
 const addFormats = require("ajv-formats");
 
-const ajv = new Ajv();
-addFormats(ajv);
+const ajv = new Ajv({ strict: false });
 
 const schema = {
     type: "object",
