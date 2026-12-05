@@ -11,25 +11,35 @@ const operationalPrerequisites = [
       "return metrics"
     ];
 
-const specDir = "./docs";
+const scanDirs = ["./docs", "./spec"];
 let complianceErrors = 0;
 
-if (!fs.existsSync(specDir)) {
-      console.error("Critical Specifications Path Unavailable.");
+const specFiles = [];
+
+scanDirs.forEach(dir => {
+      if (!fs.existsSync(dir)) {
+            console.warn(`[WARNING] Directory not found, skipping: ${dir}`);
+            return;
+      }
+      fs.readdirSync(dir)
+            .filter(f => f.endsWith(".md"))
+            .forEach(f => specFiles.push({ dir, file: f }));
+});
+
+if (specFiles.length === 0) {
+      console.error("Critical Specifications Path Unavailable — no .md files found in ./docs or ./spec.");
       process.exit(1);
 }
 
-const specFiles = fs.readdirSync(specDir).filter(f => f.endsWith(".md"));
+specFiles.forEach(({ dir, file }) => {
+      const content = fs.readFileSync(path.join(dir, file), "utf8").toLowerCase();
 
-specFiles.forEach(file => {
-      const content = fs.readFileSync(path.join(specDir, file), "utf8").toLowerCase();
-
-                    operationalPrerequisites.forEach(term => {
-                            if (!content.includes(term)) {
-                                      console.error(`[MALFORMED SPECIFICATION] Token missing: '${term}' in specification file /docs/${file}`);
-                                      complianceErrors++;
-                            }
-                    });
+      operationalPrerequisites.forEach(term => {
+            if (!content.includes(term)) {
+                  console.error(`[MALFORMED SPECIFICATION] Token missing: '${term}' in specification file ${dir}/${file}`);
+                  complianceErrors++;
+            }
+      });
 });
 
 if (complianceErrors > 0) {
