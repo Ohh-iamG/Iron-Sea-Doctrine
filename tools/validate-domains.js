@@ -33,15 +33,15 @@ files.forEach(file => {
     }
   });
 
-  let hasEarthIToken = lowerContent.includes("earth-i") || lowerContent.includes("earth—i");
-  
   alignmentMatrix.trademarks.forEach(tm => {
-    if (tm === "earth-i" || tm === "earth—i") {
+    if (tm === "EARTH-I") {
+      // Accept both hyphen (EARTH-I) and em-dash (EARTH—I) variants
+      const hasEarthIToken = lowerContent.includes("earth-i") || lowerContent.includes("earth—i");
       if (!hasEarthIToken) {
         console.error(`[COMPLIANCE BREACH] Document '${file}' fails trademark validation for token: EARTH-I`);
         completeFailureCount++;
       }
-    } else if (!lowerContent.includes(tm)) {
+    } else if (!lowerContent.includes(tm.toLowerCase())) {
       console.error(`[COMPLIANCE BREACH] Document '${file}' fails trademark validation for token: ${tm}`);
       completeFailureCount++;
     }
