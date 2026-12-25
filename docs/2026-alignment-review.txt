@@ -1,0 +1,302 @@
+IRON & SEA — 2026 ALIGNMENT REVIEW
+Working proposal for review; not a replacement for the canonical doctrine.
+Snapshot: Iron-Sea-Doctrine 42666b764f7214a66c25ab97746c263246d9e30c.
+Prepared 25 December 2026. No approval or independent verification is implied.
+
+The founder's principle remains: “Iron — human industrial agency — may never
+permanently exceed the regenerative capacity of the systems it operates
+within.” The July language rulebook is the proposed editorial baseline, not
+proof that a capability exists. SEGA 2041 is a proposed future framework,
+not enacted Australian legislation.
+
+SCOPE AND LIMITATIONS
+
+This is an initial claim register, not a completed cross-repository audit.
+Reviewed: this checkout's doctrine, README, licence, closed-loop specification
+and validation/report scripts; the linked coordination and three OS
+whitepaper READMEs; and the stabilized architecture README. The linked READMEs
+are documents of claims, not evidence of deployment or performance. Their
+retrieved content identifiers are listed below. No other repository was changed.
+
+The nine-page University Edition, the July rulebook and capability statement
+themselves, company certificates, trademark application records, fleet CSV,
+deployed applications, configurations and test records were not available in
+this checkout. The issue comments are reports of those materials, not
+independent inspection. Pages 1–9, all PDFs, whitepapers, /life-os/,
+/industrial-os/, Atmospheric OS and /compliance/ still require review.
+Do not infer that a claim was absent elsewhere because it was not located here.
+The existing canonical doctrine, licence and other repositories must not be
+silently replaced; proposed changes require founder review on review branches.
+
+STATUS AND EVIDENCE RULE
+
+Each claim must identify its subject, version, environment, date and evidence.
+Proposal = intended policy or hypothesis; design = specified architecture;
+implemented = code/configuration located; tested = reproducible test and
+results for the stated version and conditions; independently verified =
+named independent verifier, scope, method and report. These are distinct
+statuses, not automatic promotions. A document asserting a capability is not
+a test. Where evidence is missing, status is “unverified” and publication of
+the capability is blocked. Use “supports compliance with” or “aligned to the
+requirements of” only for a documented, scoped mapping; “certified” requires
+the relevant current certificate and scope. Outputs are advisory or flags for
+regulator review, not binding enforcement. Claims about customers, hosting,
+security and performance require evidence specific to each deployment.
+
+CLAIM REGISTER
+
+Locations in this repository refer to the snapshot above. External locations
+refer to the README versions identified in SOURCES. All owners are proposed
+review roles, not an assertion that anyone has accepted responsibility. All
+entries are pending founder approval and the specialist approvals named.
+
+R01 | Hierarchy | docs/doctrine.md, Technical Appendix; README, Five-OS table
+Exact: “Integrated Operating System Layers (Five-OS Hierarchy)” followed by
+BIOPHYSICAL, LIFE, INDUSTRIAL, ATMOSPHERIC, CONSTELLATION and CORE; README
+lists five levels including CORE but omits LIFE.
+Evidence/status: internal documents conflict; design only, relationship
+unresolved. Risk: misleading architecture and inconsistent definitions.
+Proposed: describe CORE as the governance/kernel layer; retain LIFE as an
+additional named layer pending founder decision on its role and counting.
+Do not present either a five- or six-layer mapping as settled. Owner: founder
+and architecture lead. Approval: pending founder and architecture review.
+
+R02 | Law | docs/doctrine.md, Part Four
+Exact: “AASB S2 climate disclosures are required for financial years
+commencing from January 2025.”
+Evidence/status: Treasury and AASB [S1, S2] describe phased commencement for
+certain entities: group 1 from 1 January 2025, group 2 from 1 July 2026 and
+group 3 from 1 July 2027, subject to eligibility and applicable rules. Legal
+claim needs current entity-specific review. Risk: implies universal coverage.
+Proposed: “Australian mandatory climate reporting applies in stages to
+eligible entities; commencement depends on the applicable reporting group.”
+Owner: legal lead. Approval: pending legal and founder review.
+
+R03 | NGER, safeguard and credits | docs/doctrine.md, Parts One and Four
+Exact: “The NGER Act measures what you emit”; “It does not verify whether the
+sequestration it represents actually occurred”; “enforcing absolute emission
+limits on the country's largest industrial facilities.”
+Evidence/status: CER [S3, S4] describes reporting of emissions and energy,
+facility net-emissions baselines, and project reports and scheduled audits
+under the ACCU scheme. This does not establish that every credit or every
+ecological outcome is independently verified. Risk: overstates or misstates
+legal scope and verification. Proposed: “NGER reporting covers specified
+greenhouse gas and energy information; the Safeguard Mechanism applies
+baselines to covered facilities. ACCU project reporting and audits have
+method- and project-specific requirements; a registry entry alone is not
+evidence of every ecological outcome.” Owner: legal and carbon-method leads.
+Approval: pending legal, scientific and founder review.
+
+R04 | Ecological return | docs/doctrine.md, Ledger Obligation;
+spec/closed-loop-spec.md, Overview and Return-to-Origin Principle
+Exact: “what it returns or commits to return”; “verified at regular intervals
+using satellite-grade remote sensing.”
+Evidence/status: proposed accounting and monitoring approach; no project data,
+validation or independent audit supplied. IPCC [S6] provides inventory
+methods for land-use carbon stocks, not validation of this platform or all
+ecological returns. Risk: commitment confused with
+outcome; satellite observations may not measure the claimed return. Proposed:
+record commitments separately from measured outcomes and independently
+verified outcomes; specify the indicator, boundary, baseline, counterfactual,
+measurement method, uncertainty, leakage, permanence, timescale and audit.
+Use remote sensing only where fit for the indicator and supported by ground
+evidence. Owner: ecology and measurement leads. Approval: pending scientific,
+independent audit and founder review.
+
+R05 | Waste and failures | docs/doctrine.md, Ledger Obligation;
+spec/closed-loop-spec.md, Nutrient Stream Classification and Category-1
+Exact: “Every stranded resource or broken loop is treated as a Category 1
+Systemic Failure.” “waste is reclassified as a nutrient stream.”
+Evidence/status: proposal, not an established classification or regulation.
+Risk: unsafe use of hazardous material and disproportionate response.
+Proposed: assess material properties, contamination, receiving-system limits
+and applicable waste law before any beneficial use; classify failures by
+documented severity, reversibility and uncertainty, with precautionary
+containment where warranted. Owner: environmental safety and legal leads.
+Approval: pending scientific, legal and founder review.
+
+R06 | Indigenous knowledge | docs/doctrine.md, Part Two
+Exact: “the part of the dataset that quantitative systems are still learning
+to see.” Evidence/status: philosophy; no consent or data-governance agreement
+supplied. AIATSIS [S5] supports Indigenous self-determination and ethical
+research. Risk: appropriation, disclosure and loss of community authority.
+Proposed: knowledge is not automatically collected, ingested or disclosed.
+Relevant communities determine participation and governance, including
+free, prior and informed consent, culturally appropriate access, use, storage,
+sharing, withdrawal and benefit arrangements, subject to agreed protocols.
+Owner: relevant communities and Indigenous ethics lead. Approval: pending
+community authority, ethics and founder review.
+
+R07 | Company and licence | README, Legal Notice; LICENSE; package.json author
+Exact: “Earth-I Ltd”; “EARTH—I PTY LTD”; “All trademarks are registered
+trademarks of Earth-I Ltd pending IP Australia registration.”
+Evidence/status: founder reports an ASIC certificate for EARTHI PTY. LTD.,
+ACN 698 220 692, and ABN advice for 15 698 220 692; originals and current
+registry records not inspected. LICENSE instead describes marks as unregistered
+and pending. Risk: misidentification, contradictory rights and licence terms.
+Proposed: subject to original-document and registry verification, use the
+exact registered name EARTHI PTY. LTD. for formal legal statements and
+distinguish the Earth-I brand; retain product names. Counsel must determine
+licensor, rights, attribution and licence changes; do not silently amend the
+licence. Record each mark, jurisdiction and application status before
+publication; use provisional ™, not ®, without confirmed registration.
+Owner: company secretary and IP counsel. Approval: pending legal, IP and
+founder review.
+
+R08 | Conflicting ABNs | Industrial and Atmospheric whitepaper READMEs,
+Trademarks & Legal Notices / Procurement & Next Steps
+Exact: “ABN 15 698 228 692”. Evidence/status: differs from the number reported
+in the founder's ABN advice (R07); neither original nor current register
+inspected here. Risk: incorrect identification. Proposed: verify against the
+original and authoritative registry before correcting each repository.
+Owner: company secretary. Approval: pending legal and founder review.
+
+R09 | Domains and report | README, Core Principle and Five-OS table;
+tools/generate-compliance-report.js:12–16
+Exact: “100-Domain Alignment Matrix”; “1,000-Domain Alignment Matrix”;
+“verified against the 1,000-Domain Alignment Matrix.”
+Evidence/status: the report generator writes a fixed string, not an observed
+domain audit. Constellation README calls out “1,000 Domains”; the issue also
+reports 3,693, whose location and definition remain unlocated. Risk: design
+scope presented as tested verification. Proposed: identify registry, version,
+definitions and actual counts for each number; label targets as targets;
+remove verification language from generated output until supported by an
+actual scoped audit. Owner: architecture and tooling leads. Approval: pending
+technical and founder review.
+
+R10 | Sovereignty and hosting | Atmospheric whitepaper README, Zero-Footprint
+Data Model and 1.1; Biophysical whitepaper README, 2.2
+Exact: “Google Cloud, Sydney region”; “No data transits offshore
+infrastructure”; “Earth-I Sovereign Cloud Network”.
+Evidence/status: these are document assertions, conflicting with the founder's
+reported browser/customer-tenancy baseline. No network traces, deployment
+configuration, retention records or contracts reviewed. Risk: inaccurate
+privacy and residency assurances. Proposed: do not publish any blanket region,
+zero-retention, browser-only or customer-controller claim until verified per
+deployment, including public demonstrations, services, logs, backups and
+third-party transfers. Owner: platform and privacy leads. Approval: pending
+technical, privacy/legal and founder review.
+
+R11 | Verification and enforcement | Atmospheric whitepaper README,
+Introduction and 2.3; Industrial whitepaper README, Executive Summary
+Exact: “verify emissions and land-use integrity in real time”; “provides
+independent verification”; “complete, tamper-proof”.
+Evidence/status: design claims; no independent assessment or validated
+deployment supplied. Risk: treating inferred signals or platform output as
+proof, certification or a regulatory decision. Proposed: “designed to provide
+advisory analysis and flag potential discrepancies for qualified review”;
+identify data limitations and independent verification separately. Owner:
+science, platform and legal leads. Approval: pending technical, scientific,
+legal and founder review.
+
+R12 | Offline and performance | Industrial whitepaper README, 3.1 and 5
+Exact: “Offline Operational Cadence (Days 1-28)”; “Up to 50,000 active
+industrial nodes.” Evidence/status: no reproducible tests or deployment data
+reviewed. Founder restricts offline claims to Biophysical OS pending proof;
+even there the implementation must be verified. Risk: design targets sold as
+demonstrated performance. Proposed: label as design targets, omit operational
+claims until reproducible tests document version, load, conditions and results.
+Owner: platform and test leads. Approval: pending technical and founder review.
+
+R13 | SEGA | docs/doctrine.md, Note on SEGA 2041; stabilized README,
+Architectural Stack
+Exact: “SEGA 2041 is not currently enacted legislation under Australian law”;
+“SEGA-2041 Regulatory authority and governance philosophy.”
+Evidence/status: current doctrine already labels SEGA a proposal; the linked
+wording could imply existing authority. Risk: conflating proposal and law.
+Proposed: “SEGA 2041 is a proposed governance framework, not enacted
+Australian legislation or an existing regulator.” Owner: legal and founder.
+Approval: pending legal and founder review.
+
+R14 | Fleet observation | issue #9 founder comment, additional evidence
+Exact: “not sure” whether edited values were printed/exported.
+Evidence/status: test/development data; source CSV and application unavailable.
+Risk: falsely asserting persistence failure or deleting evidence. Proposed:
+preserve the original file unchanged; reproduce UI edit/delete, export
+snapshot, refresh persistence, source of truth and emissions recalculation
+with controlled test records, expected/observed results and version. Do not
+claim a defect unless reproduced. Owner: product and test leads. Approval:
+pending technical and founder review.
+
+PROPOSED OPERATIONAL DEFINITIONS AND GATES — NOT ADOPTED
+
+Regenerative capacity: for a defined ecosystem, indicator, spatial boundary,
+baseline and time horizon, the estimated ability to recover or maintain its
+functions after specified pressures, with uncertainty, thresholds and sources
+explicit. It is not a single universal number. Irreversible damage: a
+documented loss unlikely to recover within a specified, ecologically and
+community-relevant horizon under credible recovery scenarios; acknowledge
+uncertainty and apply precaution where the potential harm is serious.
+Neither definition establishes a legal threshold or demonstrated model.
+
+An Ethics Gate is proposed as a human-governed decision process, not an
+automated legal authority: record evidence and uncertainty; notify affected
+parties and give a meaningful opportunity to respond, subject to urgent
+precautionary action; provide reasons and a record; manage conflicts; allow
+independent review, appeal and correction; revisit provisional decisions as
+evidence changes. Community authority and consent must be respected. Define
+roles, response times, emergency safeguards and remedies before implementation.
+
+UNIVERSITY RESEARCH PROTOCOL — PROPOSALS
+
+1. Can a defined ecological return indicator detect improvement beyond a
+   counterfactual? Pre-register sites, controls, baseline, sampling, interval,
+   uncertainty and leakage/permanence monitoring; compare independently
+   collected field measures with remote sensing. Failure: no distinguishable
+   improvement at the pre-registered threshold or inadequate data.
+2. Do proposed advisory flags identify known discrepancies? Use a blinded,
+   labelled holdout dataset; pre-register sensitivity, specificity,
+   calibration and subgroup limits; compare with independent expert review.
+   Failure: any pre-registered performance or fairness threshold is missed.
+3. Does the proposed Ethics Gate provide procedural fairness? With affected
+   communities' consent, evaluate notice, response, reasons, appeals and
+   reversal times using a pre-registered audit protocol. Failure: any
+   mandatory safeguard is absent or the agreed review target is missed.
+Thresholds, methods, ethics approval, funding and independent reviewers must
+be agreed before data collection. None of these are reported results.
+
+PUBLICATION AND REVIEW GATES
+
+Before publication or merge: founder reviews wording and hierarchy; legal
+review confirms law, entity, licence and each mark; scientists review methods,
+uncertainty and sources; relevant Indigenous communities govern participation
+and consent; privacy/security and platform leads verify each deployment claim;
+independent auditors review any claim labelled independently verified.
+Record decision, reviewer, date, version and evidence in the claim register.
+Obtain all nine University Edition pages and compare exact wording, definitions
+and version references before proposing edits. Obtain the actual rulebook,
+capability statement, registry evidence and application records. Audit the
+remaining repository paths and PDFs, including 100/1,000/3,693 domain claims,
+SOC 2, ISO 27001, TNFD, named customers, satellite verification, indicators,
+fines and offline assertions. Create separate review PRs in affected
+repositories only after their differences are reviewed; no unreviewed merge.
+
+Existing validators are structural checks, not scientific, legal or independent
+assurance. The historical CI run 47501092653 failed because the closed-loop
+validator required three tokens absent from the specification; this review
+does not fix or treat that unrelated failure as evidence of compliance.
+
+SOURCES AND RETRIEVAL
+
+S1 Treasury, climate-related financial reporting and guidance:
+https://treasury.gov.au/policy-topics/banking-and-finance/sustainable-finance/climate-financial-reporting-guidance
+S2 AASB S2 general FAQs:
+https://www.aasb.gov.au/research-resources/knowledge-hub/aasb-s2-knowledge-hub/aasb-s2-frequently-asked-questions/general-faqs/
+S3 Clean Energy Regulator, National Greenhouse and Energy Reporting Scheme:
+https://cer.gov.au/schemes/national-greenhouse-and-energy-reporting-scheme
+S4 Clean Energy Regulator, ACCU project reporting and audits:
+https://cer.gov.au/schemes/australian-carbon-credit-unit-scheme/how-to-participate-accu-scheme/project-reporting-and-audits
+S5 AIATSIS Code of Ethics for Aboriginal and Torres Strait Islander Research:
+https://aiatsis.gov.au/sites/default/files/2020-10/aiatsis-code-ethics.pdf
+S6 IPCC 2019 Refinement, Volume 4, Agriculture, Forestry and Other Land Use:
+https://www.ipcc-nggip.iges.or.jp/guidelines/2019rf/vol4
+
+External README snapshots retrieved 25 December 2026 (Git blob identifiers;
+the documents assert claims and do not establish implementation):
+https://github.com/Ohh-iamG/EI-EARTH-I/blob/10c03af947ee7d4be93339a37da2cc34a51b5754/README.md
+  blob 485324423b989c954c2df59953babc80cb7c5b08
+https://api.github.com/repos/Ohh-iamG/EI-BIOPHYSICAL-OS-WHITE-PAPER/git/blobs/8f6458ac524f9e5370596a67cea962e2046ca72b
+https://api.github.com/repos/Ohh-iamG/EI-INDUSTRIAL-OS-WHITE-PAPER/git/blobs/b8b0147f0d2ccead1cae5230374beb8449841896
+https://api.github.com/repos/Ohh-iamG/EI-ATMOSPHERIC-OS-WHITE-PAPER/git/blobs/b2fa6e465fb2d58a2bf689fd47179ab044b5e249
+https://api.github.com/repos/Ohh-iamG/EI-EARTH-I-v1.0-STABILIZED/git/blobs/97a88d16e7cd8f95ddd02b5f91d6daf822f9fb2d
+https://api.github.com/repos/Ohh-iamG/CONSTELLATION-OS/git/blobs/2b759a44ce008235cd31b0d7011dfdfb109a86fb
